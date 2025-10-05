@@ -1,0 +1,96 @@
+QMainWindow {
+    background-color:rgb(0, 0, 0);
+}
+
+QToolBar {
+    background-color:rgb(255, 255, 255);
+}
+
+QLabel {
+    color:rgb(0, 0, 0);
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    text-align: left;
+}
+
+QLineEdit {
+    background-color:rgb(255, 255, 255);
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    color:rgb(0, 0, 0);
+    border-style: solid;
+    border-color:rgb(0, 0, 0);
+    border-width: 1px;
+    border-radius: 0px;
+    selection-background-color:rgb(0, 0, 0);
+    selection-color:rgb(255, 255, 255);
+    text-align: left;
+}
+
+QToolButton {
+    border-style: solid;
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    border-width: 1px;
+    border-radius: 0px;
+    color:rgb(0, 0, 0);
+    background-color:rgb(255, 255, 255);
+    text-align: left;
+}
+QToolButton:hover {
+
+    border-style: solid;
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    border-width: 1px;
+    border-radius: 0px;
+    color:rgb(255, 255, 255);
+    background-color:rgb(0, 0, 0);
+    text-align: left;
+}
+QToolButton:pressed {
+    border-style: solid;
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    border-width: 1px;
+    border-radius: 0px;
+    color:rgb(255, 255, 255);
+    background-color:rgb(255, 255, 255);
+    text-align: left;
+}
+
+QTabBar::tab {
+    font-size: 12px;
+    font-family: 'Chivo Mono';
+    background-color:rgb(0, 0, 0);
+    border-bottom-color:rgb(0, 0, 0);
+    border-color:rgb(255, 255, 255);
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 0px;
+    color:rgb(255, 255, 255);
+    text-align: left;
+}
+QTabBar::tab:hover {
+    font-size: 12px;
+    font-family: 'Chivo Mono';
+    background-color:rgb(255, 255, 255);
+    border-bottom-color:rgb(255, 255, 255);
+    border-color:rgb(255, 255, 255);
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 0px;
+    color:rgb(0, 0, 0);
+    text-align: left;
+}
+QTabBar::tab:selected {
+    font-size: 12px;
+    font-family: 'Chivo Mono';
+    border-color:rgb(255, 255, 255);
+    border-bottom-color:rgb(0, 0, 0);
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 0px;
+    color:rgb(255, 255, 255);
+    text-align: left;
+}

@@ -1,0 +1,96 @@
+QMainWindow {
+    background-color: #ffffff;
+}
+
+QToolBar {
+    background-color: #000000;
+}
+
+QLabel {
+    color: #ffffff;
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    text-align: left;
+}
+
+QLineEdit {
+    background-color: #000000;
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    color: #ffffff;
+    border-style: solid;
+    border-color: #ffffff;
+    border-width: 1px;
+    border-radius: 0px;
+    selection-background-color: #ffffff;
+    selection-color: #000000;
+    text-align: left;
+}
+
+QToolButton {
+    border-style: solid;
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    border-width: 1px;
+    border-radius: 0px;
+    color: #ffffff;
+    background-color: #000000;
+    text-align: left;
+}
+QToolButton:hover {
+
+    border-style: solid;
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    border-width: 1px;
+    border-radius: 0px;
+    color: #000000;
+    background-color: #ffffff;
+    text-align: left;
+}
+QToolButton:pressed {
+    border-style: solid;
+    font-size: 14px;
+    font-family: 'Chivo Mono';
+    border-width: 1px;
+    border-radius: 0px;
+    color: #000000;
+    background-color: #000000;
+    text-align: left;
+}
+
+QTabBar::tab {
+    font-size: 12px;
+    font-family: 'Chivo Mono';
+    background-color: #ffffff;
+    border-bottom-color: #ffffff;
+    border-color: #000000;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 0px;
+    color: #000000;
+    text-align: left;
+}
+QTabBar::tab:hover {
+    font-size: 12px;
+    font-family: 'Chivo Mono';
+    background-color: #000000;
+    border-bottom-color: #000000;
+    border-color: #000000;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 0px;
+    color: #ffffff;
+    text-align: left;
+}
+QTabBar::tab:selected {
+    font-size: 12px;
+    font-family: 'Chivo Mono';
+    border-color: #000000;
+    border-bottom-color: #ffffff;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 0px;
+    color: #000000;
+    text-align: left;
+}
